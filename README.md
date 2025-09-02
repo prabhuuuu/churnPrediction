@@ -1,4 +1,5 @@
 # churnPrediction
+(Note: pls update the path for csv file as per your device)
 using ML concepts to implement Churn Prediction of a bank 
 I tried two different approaches for predicting customer churn:
 Deep Learning – I built a simple model using neural networks.
